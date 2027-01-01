@@ -425,7 +425,7 @@ export const projects = [
     id: "project-1",
     title: "Real Estate Website",
     github: "https://github.com/rohitkumar3848/real-estate",
-    link: "https://real-estate-z6s0.onrender.com",
+    link: "https://github.com/rohitkumar3848/real-estate",
     image: realestate,
     content:
       "The Real Estate Website enables secure user authentication, CRUD operations for property listings, user profile management, search filters, and integrated email for landlord contact. Future enhancements include real-time chat, a buying/selling/rental system, and AI-driven property recommendations.",
@@ -625,7 +625,7 @@ export const projects = [
     id: "project-10",
     title: "Portfolio",
     github: "https://github.com/rohitkumar3848/Portfolio",
-    link: "https://portfolio-jqso.onrender.com",
+    link: "https://rohitkumar3848-portfolio.netlify.app",
     image: portfolio,
     content: "A personal portfolio website built with React and styled using Tailwind CSS, showcasing projects, skills, and experience in a clean, responsive design. This site provides a streamlined, professional layout that highlights accomplishments and technical expertise effectively.",
     stack: [
