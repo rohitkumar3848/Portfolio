@@ -80,9 +80,9 @@ The environment variables are to be added onto the .env file
 
 ### Deployment
 
-You can use [Render](https://dashboard.render.com/) to deploy your site. Follow the instructions in their docs to do so.
+You can use [Netlify](https://app.netlify.com/) to deploy your site. Follow the instructions in their docs to do so.
 
-Since we have env variables, make sure to add them from the Render UI as well. [Link to Guide](https://render.com/docs/free)
+Since we have env variables, make sure to add them from the Render UI as well. [Link to Guide](https://app.netlify.com/)
 
 
 ## Installation Guide 🧑‍💻
