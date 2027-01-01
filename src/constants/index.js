@@ -40,6 +40,9 @@ import {
   codeclause,
   realestate,
   crop,
+  accenture,
+  tcs,
+  aquimo
 } from "../assets";
 
 import {
@@ -97,7 +100,22 @@ import {
   SiHtml5,
   SiWpengine,
   SiInteractiondesignfoundation,
-  SiMacys
+  SiMacys,
+  SiSpringboot,
+  SiSpringsecurity,
+  SiHibernate,
+  SiApachekafka,
+  SiDocker,
+  SiKubernetes,
+  SiJenkins,
+  SiGithubactions,
+  SiApachemaven,
+  SiSelenium,
+  SiCucumber,
+  SiInformatica,
+  SiLinux,
+  SiJfrog,
+  SiRedis,
 } from "react-icons/si";
 
 import {
@@ -109,7 +127,12 @@ import {
   FaOsi,
   FaPhp,
   FaRust,
-  FaTools
+  FaTools,
+  FaServer,
+  FaPlug,
+  FaCodeBranch,
+  FaVial,
+  FaAws,
 } from "react-icons/fa";
 
 import {
@@ -125,7 +148,7 @@ import { BsDatabaseGear, BsLayerBackward } from "react-icons/bs";
 
 export const resumeLink = "https://drive.google.com/file/d/1-d2t462WUgJYHvYG0_ItW2LVbmXEnwuE/view";
 export const repoLink = "https://github.com/rohitkumar3848";
-export const twitterLink="https://x.com/rohitkumar3848";
+export const twitterLink = "https://x.com/rohitkumar3848";
 export const callToAction = "https://www.linkedin.com/in/rohitkumar3848";
 
 export const navLinks = [
@@ -167,7 +190,7 @@ export const educationList = [
     title: "Madan Mohan Malaviya University of Technology, Gorakhpur",
     degree: "Master of Computer Application",
     duration: "November 2022 - July 2024",
-    content1: "Graduated with distinction in MCA, mastering core tech skills in DSA, MERN, and DBMS, alongside essential soft skills.",
+    content1: "Graduated with distinction in MCA, mastering core tech skills in DSA, Java, Springboot, MySQL, MongoDB, Git & Github and DBMS, alongside essential soft skills.",
   },
   {
     id: "education-2",
@@ -203,7 +226,7 @@ export const achievements = [
     event: "Leetcode",
     position: "Problem Solver",
     content1: "Badges— 100 Days Challenge & 50 Days Challenge Badges",
-    content2: "Solved 300+ problems",
+    content2: "Solved 450+ problems",
     content3: "Earned certificates in 100days of coding challenge, validating expertise and dedication.",
     project: "https://leetcode.com/u/rohit_kumar38/",
   },
@@ -241,175 +264,142 @@ export const achievements = [
 // Add your software developments skills here for example - programming languages, frameworks etc.
 export const skills = [
   {
-    title: "Programming Languages & MarkUp Languages",
+    title: "Programming & Markup Languages",
     items: [
-      {
-        id: "pl-2",
-        icon: SiPython,
-        name: "Python",
-      },
-      {
-        id: "pl-3",
-        icon: SiCplusplus,
-        name: "C++",
-      },
-      {
-        id: "pl-6",
-        icon: DiJava,
-        name: "Java",
-      },
-      {
-        id: "pl-7",
-        icon: SiC,
-        name: "C",
-      },
-      {
-        id: "pl-8",
-        icon: AiFillHtml5,
-        name: "HTML",
-      },
-      {
-        id: "pl-9",
-        icon: DiCss3,
-        name: "CSS",
-      },
-      {
-        id: "pl-10",
-        icon: SiJavascript,
-        name: "JavaScript",
-      },
-      {
-        id: "pl-11",
-        icon: SiTypescript,
-        name: "TypeScript",
-      }
+      { id: "pl-1", icon: DiJava, name: "Java" },
+      { id: "pl-2", icon: SiCplusplus, name: "C++" },
+      { id: "pl-3", icon: SiPython, name: "Python" },
+      { id: "pl-4", icon: SiC, name: "C" },
+      { id: "pl-5", icon: SiJavascript, name: "JavaScript" },
+      { id: "pl-6", icon: SiTypescript, name: "TypeScript" },
+      { id: "pl-7", icon: AiFillHtml5, name: "HTML" },
+      { id: "pl-8", icon: DiCss3, name: "CSS" },
     ],
   },
   {
-    title: "Frameworks/Libraries & BackEnd",
+    title: "Backend, Frameworks & Frontend",
     items: [
-      {
-        id: "f-1",
-        icon: SiNodedotjs,
-        name: "NodeJs",
-      },
-      {
-        id: "f-2",
-        icon: SiExpress,
-        name: "Express",
-      },
-      {
-        id: "f-3",
-        icon: SiReact,
-        name: "ReactJS",
-      },
-      {
-        id: "f-4",
-        icon: SiBootstrap,
-        name: "Bootstrap",
-      },
-      {
-        id: "f-5",
-        icon: SiTailwindcss,
-        name: "Tailwind CSS",
-      },
-      {
-        id: "f-6",
-        icon: SiJquery,
-        name: "jQuery",
-      },
+      { id: "f-1", icon: SiSpringboot, name: "Spring Boot" },
+      { id: "f-2", icon: FaServer, name: "Microservices" },
+      { id: "f-3", icon: SiHibernate, name: "Spring Data JPA / Hibernate" },
+      { id: "f-4", icon: SiSpringsecurity, name: "Spring Security / JWT" },
+      { id: "f-5", icon: FaPlug, name: "REST APIs" },
+      { id: "f-6", icon: FaCodeBranch, name: "WebSockets" },
+      { id: "f-7", icon: SiApachekafka, name: "Kafka" },
+      { id: "f-8", icon: SiReact, name: "ReactJS" },
+      { id: "f-9", icon: SiTailwindcss, name: "Tailwind CSS" },
+      { id: "f-10", icon: SiBootstrap, name: "Bootstrap" },
     ],
   },
   {
-    title: "Tools/Technologies & Database",
+    title: "Cloud, DevOps, Testing & ETL",
     items: [
-      {
-        id: "t-2",
-        icon: SiMysql,
-        name: "MySQL",
-      },
-      {
-        id: "t-3",
-        icon: SiPostman,
-        name: "Postman",
-      },
-      {
-        id: "t-4",
-        icon: SiVisualstudiocode,
-        name: "VS Code",
-      },
-      {
-        id: "t-5",
-        icon: SiGit,
-        name: "Git",
-      },
-      {
-        id: "t-6",
-        icon: AiFillGithub,
-        name: "GitHub",
-      },
-      {
-        id: "t-8",
-        icon: SiMongodb,
-        name: "MongoDB",
-      },
-      {
-        id: "t-9",
-        icon: SiVite,
-        name: "ViteJS",
-      },
-      {
-        id: "t-10",
-        icon: SiIntellijidea,
-        name: "IntelliJIdea",
-      },
-      {
-        id: "t-7",
-        icon: DiEclipse,
-        name: "Ecllipse",
-      },
-      {
-        id: "t-8",
-        icon: DiNetbeans,
-        name: "Netbeans",
-      },
+      { id: "cd-1", icon: FaAws, name: "AWS" },
+      { id: "cd-2", icon: SiDocker, name: "Docker" },
+      { id: "cd-3", icon: SiKubernetes, name: "Kubernetes" },
+      { id: "cd-4", icon: SiJenkins, name: "Jenkins" },
+      { id: "cd-5", icon: SiGithubactions, name: "GitHub Actions" },
+      { id: "cd-6", icon: SiApachemaven, name: "Maven" },
+      { id: "cd-7", icon: SiJfrog, name: "JFrog" },
+      { id: "cd-8", icon: SiSelenium, name: "Selenium WebDriver" },
+      { id: "cd-9", icon: FaVial, name: "TestNG" },
+      { id: "cd-10", icon: SiCucumber, name: "Cucumber (BDD)" },
+      { id: "cd-11", icon: SiInformatica, name: "Informatica (IICS - ETL)" },
+      { id: "cd-12", icon: SiLinux, name: "Linux" },
     ],
   },
   {
-    title: "Core Languages",
+    title: "Databases & Developer Tools",
     items: [
-      {
-        id: "t-2",
-        icon: DiDatabase,
-        name: "Database Management System",
-      },
-      {
-        id: "t-3",
-        icon: FaOsi,
-        name: "Operating System",
-      },
-      {
-        id: "t-4",
-        icon: SiBmcsoftware,
-        name: "Software Engineering",
-      },
-      {
-        id: "t-5",
-        icon: FaNetworkWired,
-        name: "Computer Network",
-      },
-      {
-        id: "t-6",
-        icon: BsDatabaseGear,
-        name: "Data Structure & Algorithms",
-      },
+      { id: "t-1", icon: SiMysql, name: "MySQL" },
+      { id: "t-2", icon: SiMongodb, name: "MongoDB" },
+      { id: "t-3", icon: SiRedis, name: "Redis" },
+      { id: "t-4", icon: SiGit, name: "Git" },
+      { id: "t-5", icon: AiFillGithub, name: "GitHub" },
+      { id: "t-6", icon: SiPostman, name: "Postman" },
+      { id: "t-7", icon: SiIntellijidea, name: "IntelliJ IDEA" },
+      { id: "t-8", icon: SiVisualstudiocode, name: "VS Code" },
+      { id: "t-9", icon: DiEclipse, name: "Eclipse" },
+      { id: "t-10", icon: DiNetbeans, name: "NetBeans" },
+      { id: "t-11", icon: SiVite, name: "ViteJS" },
     ],
   },
-
+  {
+    title: "Core CS Fundamentals",
+    items: [
+      { id: "c-1", icon: BsDatabaseGear, name: "Data Structures & Algorithms" },
+      { id: "c-2", icon: DiDatabase, name: "DBMS" },
+      { id: "c-3", icon: FaOsi, name: "Operating System" },
+      { id: "c-4", icon: FaNetworkWired, name: "Computer Network" },
+      { id: "c-5", icon: SiBmcsoftware, name: "Software Engineering" },
+    ],
+  },
 ];
+
 
 // Add your current/past professional work experience here
 export const experiences = [
+  {
+    organisation: "Accenture, Gurugram India",
+    logo: accenture,
+    link: "https://www.accenture.com/en",
+    positions: [
+      {
+        title: "Custom Software Engineer (AASE)",
+        duration: "December 2026 - Present",
+        link: "https://www.linkedin.com/in/rohitkumar3848/",
+        content: [
+          {
+            text: "Contributing to enterprise Java & Spring Boot backend development within a sprint-based Agile (Scrum) framework, delivering user stories and backend enhancements across sprints. Designing, developing, and maintaining RESTful APIs and resolving complex production/staging defects through structured debugging and root-cause analysis.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    organisation: "TCS, Gurugram India",
+    logo: tcs,
+    link: "https://www.tcs.com/",
+    positions: [
+      {
+        title: "Backend Developer",
+        duration: "August 2025 - August 2026",
+        link: "https://www.linkedin.com/in/rohitkumar3848/",
+        content: [
+          {
+            text: "Built and maintained secure, fault-tolerant RESTful APIs and Spring Boot microservices, while supporting enterprise migrations from Spring Boot 3 to Spring Boot 4 by resolving compatibility and dependency issues. Collaborated with cross-functional teams to configure secure database connections, validated connectivity using Postman tests, managed end-to-end CI/CD release activities (Git branching, code reviews, pipelines, and vulnerability fixes), and monitored Spring Batch jobs for reliable production processing.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    organisation: "Aquimo Sports Private Limited, Gurugram India",
+    logo: aquimo,
+    link: "https://octaineplay.com/",
+    positions: [
+      {
+        title: "Software Developer",
+        duration: "January 2025 - June 2025",
+        link: "https://www.linkedin.com/in/rohitkumar3848/",
+        content: [
+          {
+            text: "Contributed to backend development for a B2C real-money gaming platform. Collaborated with team members to design and enhance APIs for event scheduling, event lifecycle management, dashboards, and real-time broadcasting. Worked on interactive game modules and live event workflows (including 2D games using Cocos engine & JavaScript), handling real-time state updates, feature enhancements, and bug fixes.",
+          },
+        ],
+      },
+      {
+        title: "Software Developer Intern",
+        duration: "December 2024 - January 2025",
+        link: "https://www.linkedin.com/in/rohitkumar3848/",
+        content: [
+          {
+            text: "Developed and enhanced a geolocation validation API for the B2C platform to verify user coordinates and restrict access outside predefined zones. Handled feature enhancements, API debugging, and bug fixes across workflows to improve platform stability and accuracy.",
+          },
+        ],
+      },
+    ],
+  },
   {
     organisation: "CodeClause, India",
     logo: codeclause,
@@ -865,10 +855,10 @@ export const socialMedia = [
 
 // Your professional summary
 export const aboutMe = {
-    name: "Rohit Kumar",
-    githubUsername: 'rohitkumar3848',
-    tagLine: "A passionate software developer & Full Stack Developer",
-    intro: "Full Stack Developer with a focus on user experience and scalable solutions. As an MCA student at MMMUT, I have a solid foundation in programming and web development, with skills in C++, DSA, Node.js, MongoDB, and Express.js. Eager to make an impact in the tech industry through innovative solutions."
+  name: "Rohit Kumar",
+  githubUsername: 'rohitkumar3848',
+  tagLine: "A passionate Software Developer",
+  intro: "I am a Software Developer with 1.5+ years of experience (MCA, MMMUT Gorakhpur – 8.91 CGPA) and 700+ DSA problems solved. Currently, I work as a Custom Software Engineer (AASE) at Accenture in an Agile team, focusing on Java REST APIs, debugging, CI/CD, and AWS. Previously, at TCS, I worked on Spring Boot microservices, Spring Boot 3 to 4 migrations, CI/CD releases, and Spring Batch/Control-M monitoring. I started my career at Aquimo Sports, building geolocation validation APIs, interactive gaming modules, and live event workflows for a B2C platform."
 }
 
 // The maximum number of PRs to be displayed in the Open Source Contributions section.

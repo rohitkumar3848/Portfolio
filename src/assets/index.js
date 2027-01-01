@@ -61,6 +61,9 @@ import gfg from './gfg.jpg';
 import leetcode from './leetcode.png';
 import hackerrank from './hackerrank.png';
 import rohit from './rohit.jpg';
+import accenture from './accenture.png';
+import tcs from './tcs.png';
+import aquimo from './aquimo.jpg';
 
 
 
@@ -128,4 +131,7 @@ export {
   aml,
   khmc,
   dbrau,
+  accenture,
+  tcs,
+  aquimo
 };
